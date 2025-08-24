@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">NotesApp</string>
+    <string name="add_note">New Note</string>
+    <string name="edit_note">Edit Note</string>
+    <string name="note_details">Note Details</string>
+    <string name="note_marked_complete">Note marked complete</string>
+    <string name="note_marked_active">Note marked active</string>
+    <string name="loading_notes_error">Error while loading notes</string>
+    <string name="loading_note_error">Error while loading note</string>
+    <string name="note_not_found">Note not found</string>
+    <string name="completed_notes_cleared">Completed notes cleared</string>
+    <string name="menu_filter">Filter</string>
+    <string name="open_drawer">Open Drawer</string>
+    <string name="menu_back">Back</string>
+    <string name="menu_clear">Clear completed</string>
+    <string name="menu_delete_note">Delete note</string>
+    <string name="menu_more">More</string>
+    <string name="navigation_view_header_title">Todo</string>
+    <string name="title_hint">Title</string>
+    <string name="description_hint">Enter your note here.</string>
+    <string name="cd_save_note">Save note</string>
+    <string name="empty_note_message">Notes cannot be empty</string>
+    <string name="successfully_saved_note_message">Note saved</string>
+    <string name="list_title">Note List</string>
+    <string name="statistics_title">Statistics</string>
+    <string name="statistics_no_notes">You have no notes.</string>
+    <string name="statistics_active_notes">Active notes: %.1f%%</string>
+    <string name="statistics_completed_notes">Completed notes: %.1f%%</string>
+    <string name="statistics_error">Error loading statistics.</string>
+    <string name="no_data">No data</string>
+    <string name="loading">LOADING</string>
+
+    <string-array name="list_notes_array">
+        <item>@string/nav_all</item>
+        <item>@string/nav_active</item>
+        <item>@string/nav_completed</item>
+    </string-array>
+    <string name="nav_all">All</string>
+    <string name="nav_active">Active</string>
+    <string name="nav_completed">Completed</string>
+    <string name="label_all">All Notes</string>
+    <string name="label_active">Active Notes</string>
+    <string name="label_completed">Completed Notes</string>
+    <string name="no_notes_all">You have no notes!</string>
+    <string name="no_notes_active">You have no active notes!</string>
+    <string name="no_notes_completed">You have no completed notes!</string>
+    <string name="refresh">Refresh</string>
+    <string name="successfully_deleted_note_message">Note was deleted</string>
+    <string name="successfully_added_note_message">Note added</string>
+    <string name="no_data_description" />
+
+    <!-- Content Descriptions -->
+    <string name="notes_header_image_content_description">Notes header image</string>
+    <string name="no_notes_image_content_description">No notes image</string>
+</resources>
